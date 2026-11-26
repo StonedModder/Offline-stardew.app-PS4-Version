@@ -1,3 +1,11 @@
+<!-- unleashedapi -->
+<p align="center">
+  <a href="https://unleashedapi.com/?utm_source=github&utm_medium=readme&utm_campaign=stonedmodder&utm_content=Offline-stardew.app-PS4-Version">
+    <img src="https://raw.githubusercontent.com/StonedModder/unleashedapi/main/assets/banner-slim.png" alt="UnleashedAPI — uncensored OpenAI-compatible AI API. Free to start." width="100%">
+  </a><br>
+  Fork by <a href="https://github.com/StonedModder">StonedModder</a>. <a href="https://unleashedapi.com/?utm_source=github&utm_medium=readme&utm_campaign=stonedmodder&utm_content=Offline-stardew.app-PS4-Version"><strong>UnleashedAPI</strong></a> — uncensored OpenAI-compatible models, free to start.
+</p>
+
 <p align="center">
     <img align=center src="https://github.com/communitycenter/stardew.app/blob/main/.github/github%20banner.png?raw=true" alt="Stardew.app Logo" width="500" /></br>
     <i>Next-generation, user friendly interface for tracking your journey to gaining perfection in Stardew Valley. ✨</i>
